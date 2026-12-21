@@ -12,9 +12,8 @@ Welcome to the Clawkeepers. Our job is to help people use and contribute to Open
 
 - Confirm that you have the access and permissions needed for your area.
 - Read the relevant staff channels and ask your lead about current priorities.
-- Learn how to use Krill and the approved moderation tools.
-- Send setup, usage, and troubleshooting questions to **[Get support](https://community.openclaw.ai/)**, the official OpenClaw support pathway; keep Discord for social conversation and collaboration.
-- Know the separate routes for development bugs, private security reports, and serious incidents in the [guide](README.md#support-and-discussion) and [incident reference](incident-playbook.md).
+- Learn how to use [Krill](helpers/krill.md) and the [approved moderation tools](moderation.md#approved-moderation-tools).
+- Direct setup, usage, and troubleshooting questions to [Get support](https://community.openclaw.ai/). Review the [reporting routes](README.md#support-and-discussion) for bugs, security issues, and moderation concerns.
 
 ## First Week
 

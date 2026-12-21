@@ -23,7 +23,7 @@ body:
     attributes:
       label: Current policy section
       description: Quote or link to the current policy text.
-      placeholder: "moderation.md > Escalations: ..."
+      placeholder: "moderation.md > Choosing a Response"
     validations:
       required: true
 

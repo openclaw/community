@@ -8,7 +8,7 @@ We are the Clawkeepers, OpenClaw’s community team. We help people use and cont
 - Share accurate feature, fix, and release information.
 
 **Support and discussion**
-[Get support](https://community.openclaw.ai/) is the official OpenClaw support pathway for setup, usage, and troubleshooting. Discord remains for social conversation and collaboration. Keep development bugs on GitHub and security reports private; see the [full guide](https://github.com/openclaw/community#support-and-discussion). Moderation and safety routes stay unchanged.
+Direct setup, usage, and troubleshooting questions to [Get support](https://community.openclaw.ai/). Use Discord for conversation and collaboration. Report bugs on GitHub and follow the [full guide](https://github.com/openclaw/community#support-and-discussion) for private security reports. Send appeals and moderator reports to [appeal.gg/clawd](https://appeal.gg/clawd).
 
 **How we engage**
 - Be helpful, patient, and respectful.
@@ -24,7 +24,7 @@ When handling an issue:
 1. Understand before reacting.
 2. Explain or redirect accidental issues.
 3. Use a DM when appropriate.
-4. Escalate serious or repeated malicious behavior.
+4. Escalate serious, repeated, or clearly malicious behavior.
 5. Document important decisions.
 Protect the community; do not argue at length with disruptors.
 
@@ -34,5 +34,3 @@ Avoid toxic arguments. Focus on OpenClaw and its users. Own and correct mistakes
 **References**
 [Onboarding](https://github.com/openclaw/community/blob/main/onboarding.md) | [Moderation](https://github.com/openclaw/community/blob/main/moderation.md) | [Incident playbook](https://github.com/openclaw/community/blob/main/incident-playbook.md)
 [Krill guide](https://github.com/openclaw/community/blob/main/helpers/krill.md)
-
-**Help users. Protect the community. Keep the project moving.**
