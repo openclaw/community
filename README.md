@@ -2,16 +2,11 @@
 
 ## Our Mission
 
-The Clawkeepers are OpenClaw’s community team. We exist to help people use and contribute to OpenClaw.
+Clawkeepers are OpenClaw’s community team. We help people use and contribute to OpenClaw.
 
-Our priorities are:
-
-- Help users solve problems and understand OpenClaw.
-- Welcome new members and make the community approachable.
-- Encourage useful discussion, collaboration, and contribution.
-- Share accurate information about current features, fixes, and releases.
-
-We are here to serve the community, not to build bureaucracy or police every conversation.
+- Welcome new members and help users solve problems.
+- Encourage useful discussion and collaboration.
+- Share accurate information about features, fixes, and releases.
 
 ## Support and Discussion
 
@@ -61,20 +56,12 @@ Before or after unbanning:
 
 ## Social-Media Conduct
 
-Do not get dragged into toxic social-media arguments or public banter.
-
-Take the high road, keep the focus on OpenClaw and its users, and avoid escalating personal conflicts. If we make a mistake, own it, correct it, and move forward.
-
-Our goal is to build something valuable, not to win every argument online.
+Keep public conversations focused on OpenClaw and its users. Avoid personal arguments and public banter. Own and correct mistakes.
 
 ## Working References
-
-Keep this guide focused on principles. Use the following references for specific procedures:
 
 - [Discord version](discord.md)
 - [Clawkeepers onboarding](onboarding.md)
 - [Moderation reference](moderation.md)
 - [Safety and incident reference](incident-playbook.md)
 - [Krill guide](helpers/krill.md)
-
-**Help users. Protect the community. Keep the project moving.**

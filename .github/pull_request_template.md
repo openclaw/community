@@ -19,7 +19,9 @@ Bad: fix(auth): add a null check to the token refresh handler
 
 For internal-only work, name the actual developer or operator workflow affected.
 
-For fork branch edits, follow CONTRIBUTING.md.
+For fork pull requests, review the permissions before allowing maintainer edits.
+On forks with Actions workflows, this can also grant access to workflow secrets.
+https://docs.github.com/en/pull-requests/how-tos/work-with-forks/allowing-changes-to-a-pull-request-branch-created-from-a-fork
 -->
 
 ## What Problem This Solves
